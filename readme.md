@@ -4,11 +4,16 @@ A simple command-line tool that analyzes exoplanet data to find planets within t
 
 Current options:
   -h, --help         show this help message and exit
+
   -i, --input INPUT  Input file path
+
 
 Future options:
   -o, --output OUTPUT   Output file path
+
   -v, --verbose         Enable verbose output
+
   -s, --sort SORT       Column to sort by
-  -f, --filter FILTER [FILTER ...]
-                        Filter by column or set of columns
+
+  -f, --filter FILTER [FILTER ...] Filter by column or set of columns
+
